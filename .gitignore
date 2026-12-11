@@ -5,5 +5,6 @@ dist/
 *.spec
 *.zip
 venv/
+.venv/
 .env
 .DS_Store
